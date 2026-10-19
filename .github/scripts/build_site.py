@@ -54,7 +54,7 @@ NAV = [  # (label, url). Section anchors on proofprotocol.io: verify and adjust.
     ("GitHub", "__GITHUB__"),
 ]
 NAV_CTA = ("ProofRegister", "https://proofprotocol.io/#proofregister")
-FOOTER_LINE = "&copy; 2026 Nebulonium, Inc. Specifications licensed Proof Protocol License 1.0 / Proof Protocol License 1.0."
+FOOTER_LINE = "&copy; 2026 Nebulonium, Inc. Specifications licensed Apache-2.0 under the Proof Protocol License 1.0."
 
 CSS = """
 :root{--bg:#050505;--panel:#0c0c0c;--line:#1c1c1c;--text:#ededed;--body:#cccccc;--muted:#aaaaaa;--accent:#9ffe00;--cyan:#38c6d9}
