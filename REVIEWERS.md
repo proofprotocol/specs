@@ -1,7 +1,7 @@
 # Review Disclosure
 
 Work: specs
-Licensor: Nebulonium, Inc., dba HACKERverse (Proof Protocol)
+Licensor: Craig Thomas Ellrod (Proof Protocol)
 
 ## Declaration
 
