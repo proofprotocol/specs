@@ -2,11 +2,11 @@
 
 # ETHICS
 
-**Proof Economy Code of Ethics, as adopted by Craig Thomas Ellrod.**
+**Proof Economy Code of Ethics, as adopted by Craig Thomas Ellrod**
 
 **Version:** 1.0
 **Effective Date:** October 19, 2026
-**Adopted by:** Craig Thomas Ellrod.
+**Adopted by:** Craig Thomas Ellrod
 **Applies to:** every Proof Protocol and Proof Controller repository, the Software, every Proof issued, the Ledger and the Marks
 **Enforced by:** LICENSE.md, Part C8
 
@@ -14,7 +14,7 @@
 
 ## 1. Purpose
 
-A proof is only worth something if the party issuing it can be trusted when the result is inconvenient. This document states the rules Craig Thomas Ellrod holds itself, its customers and its contributors to, and how anyone can report a breach.
+A proof is only worth something if the party issuing it can be trusted when the result is inconvenient. This document states the rules Craig Thomas Ellrod holds themselves, their customers and their contributors to, and how anyone can report a breach.
 
 ## 2. Founding Principles
 
@@ -53,7 +53,7 @@ Craig Thomas Ellrod adopts the Founding Principles of the Proof Economy Foundati
 
 ### 3.4 Conflicts of Interest
 
-- When Craig Thomas Ellrod publishes research, a paper or a comparison involving a product, it discloses any commercial relationship with that product's vendor or its competitors.
+- When Craig Thomas Ellrod publishes research, a paper or a comparison involving a product, they disclose any commercial relationship with that product's vendor or its competitors.
 - Paying customers have no vote over methodology, test requirements or scoring.
 - A conflict that cannot be managed by disclosure is resolved by declining the engagement or the publication.
 
@@ -75,11 +75,12 @@ Craig Thomas Ellrod adopts the Founding Principles of the Proof Economy Foundati
 
 ## 4. Known Tension and How It Is Handled
 
-Craig Thomas Ellrod writes the Proof Protocol specifications and also issues Proofs, and its customers are often the vendors being tested. That sits against Principles 1 and 5. Craig Thomas Ellrod handles it this way:
+Craig Thomas Ellrod writes the Proof Protocol specifications and also issues Proofs, and their customers are often the vendors being tested. That sits against Principles 1 and 5. They handle it this way:
 
 - **Proofs are attestations of observed outcomes, not certifications.** A Proof states what happened, where, when and at what trust rung. It does not certify a product.
 - **Conformance testing and conformance marks will move to an independent body,** such as the Proof Economy Standards Alliance (PESA), as provided in LICENSE.md A3(d). Until then, conformance is decided only by the published conformance suite, which anyone can run.
 - **Vendor-funded work is labeled as such** on every Proof and publication it produces.
+- **ProofStamp issuance stays with Craig Thomas Ellrod** (LICENSE.md C9). What moves to an independent body is conformance testing and conformance marks, not the ProofStamp.
 
 This section stays in place until the transfer is complete, and each change to it is recorded in CHANGELOG.md.
 
@@ -101,7 +102,7 @@ Anyone may report a suspected breach by Craig Thomas Ellrod, a customer or a con
 - **Finding:** within 30 days, or a stated reason for more time
 - **Publication:** findings are recorded publicly in CHANGELOG.md, following Principle 7. Reporter identities are kept confidential unless the reporter agrees otherwise.
 - **No retaliation** against anyone who reports in good faith.
-- Reports about Craig Thomas Ellrod itself may also be sent to PESA once it accepts such reports.
+- Reports about Craig Thomas Ellrod may also be sent to PESA once it accepts such reports.
 
 ## 7. Enforcement
 
@@ -113,6 +114,6 @@ Craig Thomas Ellrod may update this document. Each version is dated and recorded
 
 ---
 
-*AI disclosure: drafted with AI assistance (Claude, Anthropic) at the direction of Craig Thomas Ellrod; subject to his human review before adoption.*
+*AI disclosure: drafted with AI assistance (Claude, Anthropic) at the direction of Craig Thomas Ellrod; subject to their human review before adoption.*
 
 Copyright (c) 2026 Craig Thomas Ellrod.
