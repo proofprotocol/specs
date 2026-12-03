@@ -1,4 +1,4 @@
-<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- SPDX-License-Identifier: CC-BY-4.0 -->
 
 # ETHICS
 
@@ -106,7 +106,7 @@ Anyone may report a suspected breach by Craig Thomas Ellrod, a customer or a con
 
 ## 7. Enforcement
 
-Breach of this document is handled under LICENSE.md, Part C8. Remedies include revoking affected Proofs, suspending or ending use of the Marks, terminating rights to the Software, and referral to PESA. Rights in the Specifications under the Apache License, Version 2.0 are not affected.
+Breach of this document is handled under LICENSE.md, Part C8. Remedies include revoking affected Proofs, suspending or ending use of the Marks, terminating rights to the Software, and referral to PESA. Rights in the Specification text under CC BY 4.0, or under the Apache License, Version 2.0 for earlier releases, are not affected.
 
 ## 8. Changes
 

@@ -87,9 +87,9 @@ NOTICE.md, which provides the attribution CC BY 4.0 Section 3(a) requires and mu
 
 ### A6. Earlier Versions
 
-(a) Specification versions released before October 23, 2026 were released under the Apache License, Version 2.0 (LICENSE-APACHE-2.0.md). Rights already granted in those versions are not withdrawn.
+(a) Specification versions released before October 23, 2026, or before the first CC BY 4.0 release that a Specification's CHANGELOG.md names, were released under the Apache License, Version 2.0 (LICENSE-APACHE-2.0.md). Rights already granted in those versions are not withdrawn.
 
-(b) Versions released on or after October 23, 2026 are licensed under CC BY 4.0 only. Material first published in such a version, including any material that also appears in an earlier version, is not licensed under the Apache License, Version 2.0 by reason of its publication in the later version.
+(b) Later versions are licensed under CC BY 4.0 only. Material first published in such a version, including any material that also appears in an earlier version, is not licensed under the Apache License, Version 2.0 by reason of its publication in the later version.
 
 (c) Each Specification's CHANGELOG.md names the first version licensed under CC BY 4.0.
 
