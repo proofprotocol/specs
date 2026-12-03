@@ -262,6 +262,6 @@ Licensor may publish new versions of this License. Each Specification version an
 
 ---
 
-*AI disclosure: this License was drafted with AI assistance (Claude, Anthropic) at the direction of Craig Thomas Ellrod and is subject to their human review before adoption.*
+*AI disclosure: this License was drafted with AI assistance (Claude, Anthropic) at the direction of Craig Thomas Ellrod, who reviewed and adopted it.*
 
 Copyright (c) 2026 Craig Thomas Ellrod. All rights reserved, except as licensed under Part A.

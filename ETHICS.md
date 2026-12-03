@@ -114,6 +114,6 @@ Craig Thomas Ellrod may update this document. Each version is dated and recorded
 
 ---
 
-*AI disclosure: drafted with AI assistance (Claude, Anthropic) at the direction of Craig Thomas Ellrod; subject to their human review before adoption.*
+*AI disclosure: drafted with AI assistance (Claude, Anthropic) at the direction of Craig Thomas Ellrod, who reviewed and adopted it.*
 
 Copyright (c) 2026 Craig Thomas Ellrod.

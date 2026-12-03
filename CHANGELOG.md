@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-02 (maintainer)
+- Maintainer is Craig Thomas Ellrod. The Proof Economy Standards Alliance (PESA) is planned and not yet formed; it is referenced only as a future body. Citation publisher set to Zenodo. AI disclosure lines updated.
+
 ## 2026-10-20 (licensor)
 
 - Licensor, copyright holder, maintainer and author: Craig Thomas Ellrod. Contact: CraigEllrod@gmail.com.
