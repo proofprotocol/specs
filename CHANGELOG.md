@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-02 (licensing)
+- License: Proof Protocol License 1.1 (LICENSE.md). Specification versions published here before December 2, 2026 remain under the Apache License 2.0 (Part A6). The next version released is the first under CC BY 4.0 (LICENSE-CC-BY-4.0.md). Contributions are now made under CC BY 4.0 (Part A4).
+- TRADEMARKS.md added: the Mark Usage Policy that LICENSE.md A3 and C7 refer to.
+- PATENT-SCHEDULE.md: new schedule version using License Part A2 terms (Committed and Reserved Claims); notes that the Apache License 2.0 patent license applies to versions released under it.
+
 ## 2026-12-02 (maintainer)
 - Maintainer is Craig Thomas Ellrod. The Proof Economy Standards Alliance (PESA) is planned and not yet formed; it is referenced only as a future body. Citation publisher set to Zenodo. AI disclosure lines updated.
 
